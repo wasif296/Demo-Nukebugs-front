@@ -1,0 +1,60 @@
+.app-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.app-table thead th {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  text-align: left;
+  padding: 8px 12px;
+}
+.app-table tbody td {
+  padding: 8px 12px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+}
+.app-table td,
+.app-table th {
+  vertical-align: middle;
+}
+.app-table tr:hover td {
+  background: rgba(0, 0, 0, 0.01);
+}
+.app-table th:last-child,
+.app-table td:last-child {
+  text-align: right;
+}
+.app-table td:first-child,
+.app-table th:first-child {
+  font-family: monospace;
+}
+
+/* Keep the table header visible while the table scrolls vertically */
+.app-table thead th {
+  position: sticky;
+  top: 0;
+  background: var(--mantine-white, #fff);
+  z-index: 4;
+}
+
+/* Optionally keep the first column visible during horizontal scrolling */
+.app-table th:first-child,
+.app-table td:first-child {
+  position: sticky;
+  left: 0;
+  background: var(--mantine-white, #fff);
+  z-index: 3;
+}
+
+/* Helper wrapper for tables placed inside modals/scroll areas */
+.app-table-wrapper {
+  /* keeps header sticky inside this container */
+  position: relative;
+}
+
+/* Optional helpers */
+.app-table.with-column-borders th,
+.app-table.with-column-borders td {
+  border-right: 1px solid rgba(0, 0, 0, 0.06);
+}
+.app-table.with-row-borders tbody tr {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
