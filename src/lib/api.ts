@@ -2,7 +2,7 @@ import axios from "axios";
 
 // API URLs
 const API_URL_LOCAL = "http://localhost:3000";
-const API_URL_PRODUCTION = "https://demo-back-5qe0.onrender.com";
+const API_URL_PRODUCTION = "https://nuke-bugs-demo-backend.vercel.app/";
 
 const isDevelopment = import.meta.env.DEV;
 
